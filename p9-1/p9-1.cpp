@@ -41,5 +41,6 @@ int main() {
 	cout << endl;
 
 	cout << "First and last: " << array[0] << " " << array[9] << endl;
+	
 	return 0;
 }
