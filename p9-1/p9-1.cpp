@@ -26,6 +26,14 @@ int main() {
 	}
 	cout << endl;
 
+	cout << "Even values:";
+	for (int i : array) {
+		if (i % 2 == 0) {
+			cout << " " << i;
+		}
+	}
+	cout << endl;
+
 	
 	return 0;
 }
