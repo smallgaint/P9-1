@@ -1,0 +1,25 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+	int array[10];
+	int tmp;
+
+	srand(time(0));
+	for (int i = 0; i < 10; i++) {
+		do {
+			tmp = rand() % 10000;
+		} while (tmp < 1000);
+		array[i] = tmp;
+	}
+
+	cout << "The random integers:";
+	for (int i : array) {
+		cout << " " << i;
+	}
+	cout << endl;
+
+	
+	return 0;
+}
