@@ -34,6 +34,11 @@ int main() {
 	}
 	cout << endl;
 
-	
+	cout << "Reversed order:";
+	for (int i = 9; i >= 0; i--) {
+		cout << " " << array[i];
+	}
+	cout << endl;
+
 	return 0;
 }
