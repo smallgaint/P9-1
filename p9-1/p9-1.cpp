@@ -20,6 +20,12 @@ int main() {
 	}
 	cout << endl;
 
+	cout << "Even indices:";
+	for (int i = 0; i < 10; i += 2) {
+		cout << " " << array[i];
+	}
+	cout << endl;
+
 	
 	return 0;
 }
